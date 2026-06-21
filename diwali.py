@@ -1,0 +1,36 @@
+import pygame, random, pyautogui, time
+W,H=pyautogui.size()
+screen=pygame.display.set_mode((W,H))
+pygame.display.set_caption("Happy Diwali!")
+
+bg=pygame.image.load("firecrackers.jpg")
+bg=pygame.transform.scale(bg,(W,H))
+img1=pygame.image.load("dia.png")
+img2=pygame.image.load("diya.png")
+img3=pygame.image.load("durga .png")
+img4=pygame.image.load("gift.png")
+img5=pygame.image.load("jalebi.png")
+
+while True:
+    screen.blit(bg,(0,0))
+    pygame.display.update()
+    time.sleep(1)
+    screen.blit(img1,(200,H/3))
+    pygame.display.update()
+    time.sleep(1)
+    screen.blit(img2,(400,H/3))
+    pygame.display.update()
+    time.sleep(1)
+    screen.blit(img3,(W/3,H/3))
+    pygame.display.update()
+    time.sleep(1)
+    screen.blit(img4,(W-400,H/3))
+    pygame.display.update()
+    time.sleep(2)
+    screen.blit(img5,(W/2+200,H/3-200))
+    pygame.display.update()
+    time.sleep(1)
+    for e in pygame.event.get():
+        print(e)
+        if e.type==pygame.QUIT:
+            pygame.quit()
